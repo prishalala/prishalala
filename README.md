@@ -10,7 +10,7 @@
 
 ### ⚡ What I've been up to
 
-- 🏆 **Top 16** in the UW Velocity × Stellar Blockchain Innovation Challenge with **[Kredo](https://github.com/prishalala/kredo)**, a Rust smart contract that makes identity verifiers put real money behind their checks
+- 🏆 **Top 16** in the UW Velocity × Stellar Blockchain Innovation Challenge built **[Kredo](https://github.com/prishalala/kredo)**, a Rust smart contract that makes identity verifiers put real money behind their checks
 - 🏢 Built auth, billing and portal features for a fraud-resistant hiring platform at **HuntigoX**
 - 🎓 Shipped **SkillShift+**, a Next.js career-pathways SaaS with Stripe payments and AI-driven assessments, at **Intellidu Education**
 - 📱 Shipped **2 cross-platform apps** to the Play Store: a Capacitor (iOS + Android) app and a React Native (Expo) app
