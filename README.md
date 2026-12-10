@@ -1,5 +1,5 @@
 <h1 align="center">Hey, I'm Prisha 👋</h1>
-<p align="center"><b>Software Engineering @ University of Waterloo</b><br/>I build fullstack products that fight fraud and build trust, from phishing detection to on-chain identity, and ship AI into them.</p>
+<p align="center"><b>Software Engineering @ University of Waterloo</b><br/>I build fullstack products, and ship AI into them.</p>
 
 <p align="center">
   <a href="https://linkedin.com/in/prisha-lala"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white"/></a>
